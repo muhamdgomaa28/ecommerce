@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: ecommerce-payment-system
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driver-class-name: org.h2.Driver
+
+server:
+  port: 8080
+
+logging:
+  level:
+    root: INFO
+    com.ecommerce.payment: DEBUG
+

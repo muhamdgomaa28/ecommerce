@@ -1,0 +1,3 @@
+com\ecommerce\payment\integration\AddItemTestBuilder.class
+com\ecommerce\payment\integration\HappyPathIntegrationTest.class
+com\ecommerce\payment\domain\OrderStateTransitionTest.class

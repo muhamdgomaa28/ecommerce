@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: ecommerce-payment-system-test
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driver-class-name: org.h2.Driver
+
+server:
+  port: 8080
+
+logging:
+  level:
+    root: WARN
+    com.ecommerce.payment: DEBUG
+
+payment:
+  webhook:
+    url: http://localhost:8080/api/v1/payments/webhook
+
